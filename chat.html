@@ -14,20 +14,27 @@
       color: #111827;
     }
 
-    input[type="text"] {
+    input {
       width: 100%;
       padding: 12px;
       font-size: 16px;
       border: 1px solid #d1d5db;
       border-radius: 6px;
       box-sizing: border-box;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
 
-    input[type="text"]:focus {
+    input:focus {
       outline: none;
       border-color: #2563eb;
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    #status {
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 16px;
+      min-height: 20px;
     }
 
     .row {
@@ -43,12 +50,18 @@
 <body>
 
   <h2>Shared Text Entry</h2>
-  <input type="text" id="textInput" placeholder="Type something and press Enter..." autofocus>
+  <input type="password" id="tokenInput" placeholder="Paste GitHub Token to post updates...">
+  <input type="text" id="textInput" placeholder="Type a message and press Enter...">
+  <div id="status"></div>
   
   <div id="rowsContainer"></div>
 
-  <!-- Reference shared.js via your GitHub Pages URL -->
-  <script src="https://theyellowsubmarine.github.io/Maple/chat.js"></script>
+  <!-- Cache-busted script tag so visitors always get the latest version -->
+  <script>
+    const script = document.createElement('script');
+    script.src = 'https://theyellowsubmarine.github.io/Maple/chat.js' + Date.now();
+    document.body.appendChild(script);
+  </script>
 
 </body>
 </html>

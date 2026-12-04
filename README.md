@@ -9,8 +9,8 @@ A single html file that can bypass site blocking chrome extensions.
 4. Open the "apps" folder in your files browser of choice (The default on chrome is the "Files" app)
 5. Open the file "Maple_Main_Page"
 6. Go to any app of your choice
-## Option 2 (Manuel Install)
-### Follow the steps below to install manuelly. (Make sure to unzip/extract the zip file found in the releases page)
+## Option 2 (Manual Install)
+### Follow the steps below to install manually. (Make sure to unzip/extract the zip file found in the releases page)
 1. Download the zip file called "Maple_Full"
 2. Extract the zip file
 3. Make a folder on the root called "apps"

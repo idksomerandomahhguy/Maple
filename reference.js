@@ -1,1 +1,1 @@
-window.banner = "Welcome to Maple!";
+window.banner = "*NEEDS UPDATE | PLEASE GET THE NEWEST INSTALLER OR INSTALL MANUALLY*";
